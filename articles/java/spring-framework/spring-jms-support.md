@@ -157,7 +157,7 @@ When all the three classes exist in the classpath, which one is used? The follow
 > | not set                              | `false`                    | `ServiceBusJmsConnectionFactory` | `ServiceBusJmsConnectionFactory`       |
 > | `true`                               | not set                    | `JmsPoolConnectionFactory`       | `JmsPoolConnectionFactory`             |
 > | `true`                               | `true`                     | `CachingConnectionFactory`       | `CachingConnectionFactory`             |
-> | `true`                               | `false`                    | `JmsPoolConnectionFactory`       | `JmsPoolConnectionFactory`             |
+> | `true`                               | `false`                    | `JmsPoolConnectionFactory`       | `ServiceBusJmsConnectionFactory`       |
 > | `false`                              | not set                    | `CachingConnectionFactory`       | `ServiceBusJmsConnectionFactory`       |
 > | `false`                              | `true`                     | `CachingConnectionFactory`       | `CachingConnectionFactory`             |
 > | `false`                              | `false`                    | `ServiceBusJmsConnectionFactory` | `ServiceBusJmsConnectionFactory`       |
