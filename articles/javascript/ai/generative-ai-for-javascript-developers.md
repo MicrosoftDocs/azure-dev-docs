@@ -95,5 +95,5 @@ Learn more in the [Azure Cosmos DB session of the course](https://www.youtube.co
 
 Learn which Azure tools and services fit common AI app architectures, including chat apps, RAG apps, and autonomous agents. This session also shows how to use Azure Developer CLI (AZD) to deploy apps and compare serverless and container-based hosting options.
 
-Learn more in the [Azure tools and services session of the course](https://github.com/microsoft/generative-ai-with-javascript/blob/main/videos/sessions/09-azure-tools.md):
+Learn more in the Azure tools and services session of the course:
 - [Video](https://www.youtube.com/watch?v=WB6Fpzhwyug&list=PLlrxD0HtieHi5ZpsHULPLxm839IrhmeDk&index=10)
