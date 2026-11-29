@@ -297,6 +297,6 @@ In this quickstart, you protect WebSphere Liberty/Open Liberty applications with
 - [Social Media Login 1.0](https://openliberty.io/docs/latest/reference/feature/socialLogin-1.0.html)
 - [OpenID Connect Client 1.0](https://openliberty.io/docs/latest/reference/feature/openidConnectClient-1.0.html)
 - [What is OpenID Connect](https://openid.net/developers/how-connect-works/)
-- [Programmatic Security Policy Configuration](https://jakarta.ee/specifications/servlet/6.1/jakarta-servlet-spec-6.1#programmatic-security-policy-configuration)
+- [Programmatic Security Policy Configuration](https://jakarta.ee/specifications/servlet/6.1/jakarta-servlet-spec-6.1.html#programmatic-security-policy-configuration)
 - [How to Secure a RESTful Web Service Using Jakarta EE](https://jakarta.ee/learn/starter-guides/how-to-secure-a-restful-web-service/)
 - [Jakarta Expression Language](https://jakarta.ee/specifications/expression-language/)
