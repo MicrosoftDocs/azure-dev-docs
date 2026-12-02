@@ -296,11 +296,13 @@ Verify your `azd` installation completed successfully by running the `azd versio
 azd version
 ```
 
-`azd` prints the current version:
+`azd` prints the installed version, similar to the following example:
 
 ```output
-azd version 1.9.5 (commit cd2b7af9995d358aab33c782614f801ac1997dde)
+azd version 1.40.0 (commit 53b4dddd6ffdbaf5753d923938567a3e182ae54b) (stable)
 ```
+
+Your version, commit hash, and update channel might differ. To check the latest stable version, see the [GitHub release page](https://github.com/Azure/azure-dev/releases/latest).
 
 ## Update the Azure Developer CLI
 
