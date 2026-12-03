@@ -4,7 +4,8 @@ description: Support to deploy apps from GitHub to Azure
 author: N-Usha 
 ms.author: ushan 
 ms.topic: reference
-ms.service: github
+ms.service: azure
+ms.subservice: developer
 ms.date: 09/24/2021
 ms.custom: github-actions-azure, devx-track-arm-template
 ---

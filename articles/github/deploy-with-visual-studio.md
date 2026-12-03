@@ -4,7 +4,8 @@ description: Visual Studio and Visual Studio Code resources to deploy apps from 
 author: N-Usha 
 ms.author: ushan 
 ms.topic: reference
-ms.service: github
+ms.service: azure
+ms.subservice: developer
 ms.date: 05/05/2020
 ---
 
