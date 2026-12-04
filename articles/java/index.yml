@@ -8,7 +8,7 @@ metadata:
   title: Azure for Java Developer Documentation
   description: Get started developing apps for the cloud with these tutorials and tools for Java developers.
   ms.topic: hub-page
-  ms.date: 06/15/2025
+  ms.date: 12/04/2026
   author: KarlErickson
   ms.author: sandeepsen
   ms.custom: devx-track-java, devx-track-extended-java
@@ -48,6 +48,21 @@ conceptualContent:
       footerLink:
         text: See more
         url: ai/index.yml
+
+    - title: Build agents
+      links:
+        - text: Create an agent with Java and Microsoft Foundry
+          itemType: quickstart
+          url: /azure/foundry/quickstarts/get-started-code?tabs=java
+        - text: Connect a Java agent to MCP tools
+          itemType: how-to-guide
+          url: /azure/foundry/agents/how-to/tools/model-context-protocol?pivots=java
+        - text: Build a remote MCP server with Java
+          itemType: quickstart
+          url: /azure/azure-functions/scenario-custom-remote-mcp-server?pivots=programming-language-java
+        - text: Explore hosted agents
+          itemType: overview
+          url: /azure/foundry/agents/concepts/hosted-agents
 
     - title: Tools, IDEs, and supported JDKs
       links:
@@ -224,7 +239,7 @@ conceptualContent:
         url: ee/index.yml
 
 tools:
-  title: Tools
+  title: Developer tools
   items:
     - title: Azure Toolkit for IntelliJ
       imageSrc: /media/logos/logo_intellij.svg
@@ -244,6 +259,18 @@ tools:
     - title: Azure CLI
       imageSrc: /media/logos/logo_CLIgeneric.svg
       url: /cli/azure
+    - title: Azure Developer CLI (azd)
+      imageSrc: https://static.docs.com/ui/media/product/azure/azure-developer-cli.svg
+      url: ../azure-developer-cli/overview.md
+    - title: GitHub Copilot for Azure
+      imageSrc: /azure/media/index/azure.svg
+      url: ../github-copilot-azure/introduction.md
+    - title: Azure MCP Server
+      imageSrc: /azure/media/index/azure.svg
+      url: ../azure-mcp-server/overview.md
+    - title: Azure Skills
+      imageSrc: /azure/media/index/azure.svg
+      url: ../azure-skills/overview.md
     - title: Jenkins on Azure
       imageSrc: /media/logos/logo_jenkins.svg
       url: /azure/jenkins

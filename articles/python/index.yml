@@ -7,7 +7,7 @@ summary: |
 metadata:
   title: Azure for Python developers
   description: Get started developing with Python on Azure using services like Azure Functions, App Service, Container Apps, Machine Learning, Storage, Database for PostgreSQL, and the Azure SDK for Python.
-  ms.date: 06/02/2025
+  ms.date: 12/04/2026
   ms.topic: landing-page
   ms.collection: collection
   ms.service: azure-python
@@ -49,6 +49,20 @@ landingContent:
             url: ./azure-ai-for-python-developers.md
           - text: Python enterprise RAG chat sample
             url: ./get-started-app-chat-template.md
+  - title: Build agents
+    linkLists:
+      - linkListType: get-started
+        links:
+          - text: Create an agent with Microsoft Agent Framework
+            url: /agent-framework/get-started/your-first-agent?pivots=programming-language-python
+          - text: Create an agent with Python and Microsoft Foundry
+            url: /azure/foundry/quickstarts/get-started-code?tabs=python
+          - text: Connect an agent to MCP tools with Python
+            url: /azure/foundry/agents/how-to/tools/model-context-protocol?pivots=python
+          - text: Build a remote MCP server with Python
+            url: /azure/azure-functions/scenario-custom-remote-mcp-server?pivots=programming-language-python
+          - text: Deploy a hosted agent with Python
+            url: /azure/foundry/agents/quickstarts/quickstart-hosted-agent?pivots=python
   - title: Containers
     linkLists:
       - linkListType: tutorial
@@ -105,6 +119,14 @@ landingContent:
             url: https://code.visualstudio.com/docs/languages/python
           - text: Azure Command-Line Interface (CLI)
             url: /cli/azure/install-azure-cli
+          - text: Azure Developer CLI (azd)
+            url: ../azure-developer-cli/overview.md
+          - text: GitHub Copilot for Azure
+            url: ../github-copilot-azure/introduction.md
+          - text: Azure MCP Server
+            url: ../azure-mcp-server/overview.md
+          - text: Azure Skills
+            url: ../azure-skills/overview.md
           - text: Windows Subsystem for Linux (WSL)
             url: /windows/wsl/install-win10
           - text: Visual Studio (for Python/C++ development)
