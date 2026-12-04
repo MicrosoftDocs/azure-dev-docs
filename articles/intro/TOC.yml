@@ -18,6 +18,8 @@ items:
         href: hosting-apps-on-azure.md
       - name: Connect apps to Azure services
         href: connect-to-azure-services.md
+      - name: Passwordless connections for Azure services
+        href: passwordless-overview.md
       - name: Create Azure resources
         href: azure-developer-create-resources.md
       - name: Key concepts for building Azure apps
