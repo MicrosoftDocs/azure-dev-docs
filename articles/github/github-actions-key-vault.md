@@ -2,7 +2,8 @@
 title: Use Azure Key Vault secrets in a GitHub Actions workflow
 description: Securely retrieve secrets with GitHub Actions and Azure Key Vault.
 ms.topic: sample
-ms.service: github
+ms.service: azure-key-vault
+ms.subservice: secrets
 ms.date: 06/30/2025
 ms.custom: github-actions-azure
 ---

@@ -4,7 +4,8 @@ description: Support to deploy databases from GitHub to Azure
 author: ramiMSFT 
 ms.author: rabououn 
 ms.topic: reference
-ms.service: github
+ms.service: azure
+ms.subservice: developer
 ms.date: 02/15/2023
 ms.custom: github-actions-azure
 ---

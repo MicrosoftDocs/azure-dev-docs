@@ -4,7 +4,8 @@ description: Securely authenticate to Azure services from GitHub Actions workflo
 author: wangzelin007
 ms.author: zelinwang
 ms.topic: reference
-ms.service: github
+ms.service: azure
+ms.subservice: developer
 ms.date: 07/01/2024
 ms.custom:
   - github-actions-azure
