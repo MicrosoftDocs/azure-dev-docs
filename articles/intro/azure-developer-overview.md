@@ -4,8 +4,9 @@ description: An overview of Azure from a developer's perspective.
 keywords: azure billing, azure portal
 ms.service: azure
 ms.topic: overview
-ms.date: 03/25/2026
+ms.date: 12/04/2026
 ms.custom: overview
+ai-usage: ai-assisted
 ---
 
 # Azure for developers overview
@@ -24,7 +25,7 @@ Azure is a cloud platform designed to simplify the process of building modern ap
 
 Azure supports the most popular programming languages in use today, including .NET, C++, Go, Java, JavaScript, Python, and Rust. With a comprehensive SDK and extensive support in tools you already use like VS Code, Visual Studio, IntelliJ, and Eclipse, Azure builds on the skills you already have and helps you be productive right away.
 
-Azure also provides a suite of developer tools that streamline how you build, deploy, and manage cloud applications.
+Azure also provides a suite of developer tools that streamline how you build, deploy, and manage cloud applications. Many of these tools work with AI coding assistants like GitHub Copilot, so you can describe what you want in natural language and let an agent help you provision, deploy, troubleshoot, and modernize your apps.
 
 ## Application development scenarios on Azure
 
@@ -42,11 +43,15 @@ Common software development and deployment scenarios on Azure include the follow
 
 - **Container based architectures -** Use container-based services to modernize your apps. Whether you need a private registry for container images, you're containerizing an existing app for easier deployment, deploying microservices-based applications, or managing containers at scale, Azure has solutions that support your needs.
 
-- **AI driven applications -** Build AI-powered applications on your terms, in your preferred programming language, in the cloud, on-premises, or at the edge. Azure provides access to powerful foundation models through Azure OpenAI, prebuilt AI services for speech, vision, and language, and tools for building intelligent agents using the Model Context Protocol (MCP). Get started with [AI app development on Azure](../ai/azure-ai-for-developers.md) or explore [AI resources by programming language](../ai/resources-overview.md).
+- **App modernization and migration -** Upgrade and move existing apps to Azure with AI assistance. [GitHub Copilot modernization](../github-copilot-app-modernization/overview.md) assesses your code, creates an upgrade or migration plan, applies code changes, and helps fix build errors and vulnerabilities. It supports Java, .NET, C++, JavaScript, TypeScript, and Python projects. For details, see [Languages and frameworks supported by GitHub Copilot modernization](../github-copilot-app-modernization/languages.md).
+
+- **AI driven applications -** Build AI-powered applications and agents on your terms, in your preferred programming language, in the cloud, on-premises, or at the edge. [Microsoft Foundry](/azure/foundry/what-is-foundry) gives you access to a broad catalog of models, including Azure OpenAI models, along with tools for building, evaluating, and deploying intelligent agents. Azure also provides prebuilt AI services for speech, vision, language, and search, and supports the Model Context Protocol (MCP) so your agents can call tools and services. Get started with [AI app development on Azure](../ai/azure-ai-for-developers.md) or explore [AI resources by programming language](../ai/resources-overview.md).
 
 - **Modern serverless architectures -** Use Azure Functions to simplify building event-driven solutions, whether responding to HTTP requests, handling file uploads in Blob storage, or processing queue events. You write only the code necessary to handle your event without worrying about servers or framework code. Use more than 250 connectors to Azure and other services to tackle integration problems.
 
-- **Developer tools -** Azure provides tools for every stage of the development lifecycle, including the [Azure Developer CLI (`azd`)](../azure-developer-cli/overview.md), [GitHub Copilot for Azure](../github-copilot-azure/introduction.md), [Azure Tools for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-node-azure-pack), and [Azure development with Visual Studio](/visualstudio/azure/overview-azure-integration). For a hands-on walkthrough, see [Quickstart: Azure developer tools](quickstart-developer-tools.md).
+- **Developer tools -** Azure provides tools for every stage of the development lifecycle, including the [Azure Developer CLI (`azd`)](../azure-developer-cli/overview.md), [Azure Tools for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-node-azure-pack), and [Azure development with Visual Studio](/visualstudio/azure/overview-azure-integration). For a hands-on walkthrough, see [Quickstart: Azure developer tools](quickstart-developer-tools.md).
+
+- **Agentic development tools -** Bring Azure expertise into your AI coding assistant. The [Azure MCP Server](../azure-mcp-server/overview.md) lets agents in GitHub Copilot and other MCP-compatible clients work with your Azure resources by using natural language. [Azure Skills](../azure-skills/overview.md) add Azure-specific knowledge and workflows, such as preparing, validating, and deploying apps, to compatible AI assistants. [GitHub Copilot for Azure](../github-copilot-azure/introduction.md) brings these capabilities into Visual Studio Code and Visual Studio.
 
 How do you implement those scenarios? The next article, "Key Azure services for developers", gives several Azure service options to implement each scenario.
 

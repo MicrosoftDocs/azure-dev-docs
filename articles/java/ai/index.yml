@@ -8,7 +8,7 @@ metadata:
   description: Get started using Azure AI with Java.
   author: achandmsft
   ms.author: achand
-  ms.date: 01/13/2026 
+  ms.date: 12/04/2026
   ms.topic: landing-page
   ms.custom: devx-track-java, devx-track-extended-java
 
@@ -37,3 +37,15 @@ landingContent:
             url: /azure/ai-services/openai/quickstart?tabs=bash&pivots=programming-language-java&toc=/azure/developer/java/ai/toc.json&bc=/azure/developer/java/breadcrumb/toc.json
           - text: Generate images
             url: /azure/ai-services/openai/dall-e-quickstart?tabs=bash&pivots=programming-language-java&toc=/azure/developer/java/ai/toc.json&bc=/azure/developer/java/breadcrumb/toc.json
+  - title: Build agents
+    linkLists:
+      - linkListType: get-started
+        links:
+          - text: Create an agent with Java and Microsoft Foundry
+            url: /azure/foundry/quickstarts/get-started-code?tabs=java
+          - text: Connect a Java agent to MCP tools
+            url: /azure/foundry/agents/how-to/tools/model-context-protocol?pivots=java
+          - text: Build a remote MCP server with Java
+            url: /azure/azure-functions/scenario-custom-remote-mcp-server?pivots=programming-language-java
+          - text: Explore hosted agents
+            url: /azure/foundry/agents/concepts/hosted-agents

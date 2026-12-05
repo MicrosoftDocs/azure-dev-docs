@@ -1,7 +1,7 @@
 ---
 title: "Azure developer documentation: What's new"
 description: "What's new in the Azure developer documentation."
-ms.date: 09/02/2026
+ms.date: 12/04/2026
 ai-usage: ai-generated
 author: sandeep-sen
 ms.author: sandeepsen
@@ -11,6 +11,160 @@ ms.topic: whats-new
 # Azure developer documentation: What's new
 
 Welcome to what's new in the [Azure developer documentation](../index.yml) for the last three months. This article lists some of the major changes to docs during this period.
+
+## What's new for November 2026
+
+### Azure Developer CLI (azd)
+
+New articles:
+
+- [Deploy to Azure Functions with Azure Developer CLI](../azure-developer-cli/function-app-deployments.md)
+- [Deploy to an Azure Storage static website with Azure Developer CLI](../azure-developer-cli/storage-static-website-deployments.md)
+- [Microsoft Foundry evaluations extension overview](../azure-developer-cli/extensions/foundry-evaluations-extension.md)
+- [Microsoft Foundry datasets extension overview](../azure-developer-cli/extensions/foundry-datasets-extension.md)
+
+Updated articles:
+
+- [Remote builds support with Azure Container Registry](../azure-developer-cli/remote-builds.md) - Clarified when Azure Container Registry remote builds fall back to a local build and how that behavior differs from Azure Functions remote builds.
+- [Quickstart: Deploy an Azure Developer CLI template](../azure-developer-cli/get-started.md) - Simplified and aligned the quickstart workflow.
+
+### Azure for Java developers
+
+Updated articles:
+
+- [App configuration support](../java/spring-framework/app-configuration-support.md) - Added guidance for startup timeouts, snapshots, tag filters, and dependencies for web and nonweb applications.
+
+### Azure for Rust developers
+
+New articles:
+
+- [Authenticate Rust apps during local development by using developer accounts](../rust/sdk/authentication/local-development-dev-accounts.md)
+- [Authenticate Rust apps during local development by using service principals](../rust/sdk/authentication/local-development-service-principal.md)
+- [Authenticate to Azure resources from Rust apps hosted on-premises](../rust/sdk/authentication/on-premises-apps.md)
+- [Authenticate Azure-hosted Rust apps by using a system-assigned managed identity](../rust/sdk/authentication/system-assigned-managed-identity.md)
+- [Authenticate Azure-hosted Rust apps by using a user-assigned managed identity](../rust/sdk/authentication/user-assigned-managed-identity.md)
+- [Additional methods to authenticate to Azure resources from Rust apps](../rust/sdk/authentication/additional-methods.md)
+
+### Azure MCP Server
+
+New articles:
+
+- [Azure MCP Server tools for Azure Optimization](../azure-mcp-server/tools/azure-optimization.md)
+
+Updated articles:
+
+- [Azure MCP Server tools for Azure Advisor](../azure-mcp-server/tools/azure-advisor.md) - Added insight and recommendation guidance for cost optimization, idle resources, and potential savings.
+- [Azure MCP Server tools for Azure IoT Hub](../azure-mcp-server/tools/azure-iot-hub.md) - Added device identity, registry statistics, and device twin inspection guidance.
+
+### Azure Skills
+
+New articles:
+
+- [Azure skill for Azure Advisor cost optimization](../azure-skills/plugins/azure-advisor/azure-advisor-cost-optimization.md)
+
+Updated articles:
+
+- [Azure skill for Foundry IQ (Azure AI Search)](../azure-skills/plugins/foundry-iq/foundry-iq.md) - Expanded guidance for entity graphs, topic graphs, and ontologies.
+
+### GitHub Copilot app modernization
+
+New articles:
+
+- [Assess SQL Server migration readiness with the Modernize CLI (preview)](../github-copilot-app-modernization/modernization-agent/assess-sql-server.md)
+- [Migrate Oracle-dependent applications to PostgreSQL with the Modernize CLI (preview)](../github-copilot-app-modernization/modernization-agent/migrate-oracle-to-postgresql.md)
+- [Generate and use rulebooks with the Modernize CLI](../github-copilot-app-modernization/modernization-agent/rulebooks.md)
+
+## What's new for October 2026
+
+### Azure Developer CLI (azd)
+
+Updated articles:
+
+- [Deploy to Azure Container Apps using the Azure Developer CLI](../azure-developer-cli/container-apps-workflows.md) - Added guidance for image-based deployment to Azure Container Apps express (preview).
+
+### Azure for Python developers
+
+Updated articles:
+
+- [Use the Azure libraries (SDK) for Python](../python/sdk/azure-sdk-overview.md) - Linked to the Azure SDKs Python version support policy.
+
+### Azure Skills
+
+New articles:
+
+- [Azure plugins](../azure-skills/plugins/index.md)
+- [Azure skill for Cost Analysis](../azure-skills/plugins/azure-cost/cost-analysis.md)
+- [Azure skill for Cost Estimation](../azure-skills/plugins/azure-cost/cost-estimation.md)
+- [Azure skill for Cost Governance](../azure-skills/plugins/azure-cost/cost-governance.md)
+- [Azure skill for Cost Optimization](../azure-skills/plugins/azure-cost/cost-optimization.md)
+- [Azure skill for Azure Local](../azure-skills/plugins/azure-local/azure-local.md)
+- [Azure skill for Azure Local Multi-Rack](../azure-skills/plugins/azure-local/azure-local-multi-rack.md)
+- [Azure skill for Foundry IQ (Azure AI Search)](../azure-skills/plugins/foundry-iq/foundry-iq.md)
+
+Updated articles:
+
+- [What is Azure Skills?](../azure-skills/overview.md) - Explained the core Azure Skills plugin and independently installable specialized plugins.
+
+### GitHub Copilot app modernization
+
+New articles:
+
+- [Configure a custom model in Visual Studio Code for network-restricted environments](../github-copilot-app-modernization/configure-custom-model-visual-studio-code.md)
+- [Configure bring your own model or key for the Modernize CLI](../github-copilot-app-modernization/modernization-agent/configure-bring-your-own-model-key.md)
+
+### TypeSpec
+
+Updated articles:
+
+- [Quickstart: Create a new API project with TypeSpec and TypeScript](../typespec/quickstart-scaffold-typescript.md) - Added noninteractive setup and deployment guidance and updated the generated-code and container examples.
+
+## What's new for September 2026
+
+### Azure Developer CLI (azd)
+
+New articles:
+
+- [Azure Developer CLI template development overview](../azure-developer-cli/build-templates-overview.md)
+- [Explore and edit Azure Developer CLI template files](../azure-developer-cli/explore-edit-templates.md)
+- [Extend an azd template by adding an Azure service](../azure-developer-cli/extend-template.md)
+- [Start with a new Azure Developer CLI template](../azure-developer-cli/start-with-new-template.md)
+- [Choose a container build and deployment workflow](../azure-developer-cli/container-build-deploy-options.md)
+
+### Azure for Java developers
+
+Updated articles:
+
+- [Java libraries, drivers, and Spring modules for Azure](../java/sdk/libraries-drivers-modules.md) - Updated the table of libraries, drivers, Spring modules, and getting-started guides.
+
+### Azure MCP Server
+
+New articles:
+
+- [Azure MCP Server tools for Azure Data Manager for Energy](../azure-mcp-server/tools/azure-data-manager-for-energy.md)
+- [Plan Azure platform landing zones with Azure MCP Server](../azure-mcp-server/azure-services/azure-mcp-server-for-platform-landing-zone.md)
+
+Updated articles:
+
+- [Connect Azure MCP Server to sovereign clouds](../azure-mcp-server/how-to/connect-sovereign-clouds.md) - Expanded configuration guidance for remote deployments and cloud-specific authentication.
+- [Azure MCP Server tools for Azure Deploy](../azure-mcp-server/tools/azure-deploy.md) - Added Azure MCP CLI examples and parameter guidance.
+
+### Azure Skills
+
+New articles:
+
+- [Azure skill for Azure Kusto Graph](../azure-skills/plugins/azure-kusto-graph/azure-kusto-graph.md)
+- [Azure skill for Azure Kusto IRQL](../azure-skills/plugins/azure-kusto-graph/azure-kusto-irql.md)
+- [Azure skill for Azure Kusto IRQL Graph](../azure-skills/plugins/azure-kusto-graph/azure-kusto-irql-graph.md)
+
+Updated articles:
+
+- [Azure skill for Azure Prepare](../azure-skills/skills/azure-prepare.md) - Added Azure Functions hosting-plan and cold-start planning guidance.
+
+### Terraform on Azure
+
+New articles:
+
+- [Prevent Terraform drift for stateful Azure resources](../terraform/prevent-terraform-drift-stateful-resources.md)
 
 ## What's new for August 2026
 
