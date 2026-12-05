@@ -9,7 +9,7 @@ metadata:
   description: Build JavaScript and TypeScript apps on Azure with the Azure SDK, AI services, hosting platforms, and developer tools. Tutorials, quickstarts, and API reference.
   author: sandeep-sen
   ms.author: diberry
-  ms.date: 05/20/2026
+  ms.date: 12/04/2026
   ms.topic: landing-page
   ms.service: azure-javascript
   ms.custom: devx-track-js, engagement-fy23
@@ -44,9 +44,6 @@ conceptualContent:
           - itemType: how-to-guide
             text: Configure your JavaScript develop environment for Azure
             url: ./core/configure-local-development-environment.md
-          - itemType: how-to-guide
-            text: Tools for JavaScript developers on Azure
-            url: ./node-azure-tools.md
           - itemType: overview
             text: Hosting applications on Azure
             url: ../intro/hosting-apps-on-azure.md
@@ -73,9 +70,40 @@ conceptualContent:
           - itemType: quickstart
             text: Use RAG with LlamaIndex
             url: ./ai/get-started-app-chat-template-llamaindex.md
+      - title: Build agents
+        links:
+          - itemType: quickstart
+            text: Create an agent with TypeScript and Microsoft Foundry
+            url: /azure/foundry/quickstarts/get-started-code?tabs=typescript
           - itemType: tutorial
             text: Build a LangChain.js agent with Azure AI Search
             url: ai/langchain-agent-on-azure.md
+          - itemType: how-to-guide
+            text: Connect an agent to MCP tools with TypeScript
+            url: /azure/foundry/agents/how-to/tools/model-context-protocol?pivots=typescript
+          - itemType: quickstart
+            text: Build a remote MCP server with JavaScript
+            url: /azure/azure-functions/scenario-custom-remote-mcp-server?pivots=programming-language-javascript
+          - itemType: how-to-guide
+            text: Deploy a hosted agent with the JavaScript SDK
+            url: /azure/foundry/agents/how-to/deploy-hosted-agent?pivots=javascript
+      - title: Developer tools
+        links:
+          - itemType: how-to-guide
+            text: Tools for JavaScript developers on Azure
+            url: ./node-azure-tools.md
+          - itemType: overview
+            text: Azure Developer CLI (azd)
+            url: ../azure-developer-cli/overview.md
+          - itemType: overview
+            text: GitHub Copilot for Azure
+            url: ../github-copilot-azure/introduction.md
+          - itemType: overview
+            text: Azure MCP Server
+            url: ../azure-mcp-server/overview.md
+          - itemType: overview
+            text: Azure Skills
+            url: ../azure-skills/overview.md
       - title: Add storage & data
         links:
           - itemType: concept
@@ -87,9 +115,12 @@ conceptualContent:
           - itemType: tutorial
             text: Azure Cosmos DB for MongoDB
             url: /azure/documentdb/tutorial-nodejs-web-app
-          - itemType: tutorial
-            text: Azure Cosmos DB for PostgreSQL
-            url: /azure/cosmos-db/postgresql/quickstart-app-stacks-nodejs
+          - itemType: reference
+            text: Azure Database for PostgreSQL with JavaScript
+            url: /javascript/api/overview/azure/database-for-postgresql?view=azure-node-latest
+          - itemType: concept
+            text: Scale PostgreSQL with elastic clusters
+            url: /azure/postgresql/elastic-clusters/concepts-elastic-clusters
           - itemType: tutorial
             text: Azure Cosmos DB for Cassandra
             url: /azure/cosmos-db/cassandra/manage-data-nodejs

@@ -2,19 +2,17 @@
 title: Passwordless connections for Azure services
 description: Describes the security challenges with passwords and introduces passwordless connections for Azure services.
 ms.topic: overview
-ms.date: 06/24/2026
+ms.date: 12/04/2026
 ms.author: sandeepsen
 author: sandeep-sen
 ms.service: azure
 ms.custom: devx-track-java, devx-track-javaee, passwordless-dotnet, passwordless-go, passwordless-java, passwordless-js, passwordless-python
+ai-usage: ai-assisted
 ---
 
 # Passwordless connections for Azure services
 
-> [!NOTE]
-> Passwordless connections is a language-agnostic feature spanning multiple Azure services. Although the current documentation focuses on a few languages and services, we're currently in the process of producing additional documentation for other languages and services.
-
-This article describes the security challenges with passwords and introduces passwordless connections for Azure services.
+Passwordless connections are a language-agnostic approach that works across many Azure services. This article describes the security challenges with passwords and introduces passwordless connections for Azure services.
 
 ## Security challenges with passwords and secrets
 
@@ -39,11 +37,48 @@ You can now use passwordless connections in your apps to connect to Azure-based 
 
 The recommended authentication option for secure, passwordless connections is to use managed identities and Azure role-based access control (RBAC) in combination. By using this approach, you don't have to manually track and manage many different secrets for managed identities because Azure securely handles these tasks internally.
 
-You can configure passwordless connections to Azure services by using Service Connector or you can configure them manually. Service Connector enables managed identities in app hosting services like Azure App Service and Azure Container Apps. Service Connector also configures backend services with passwordless connections by using managed identities and Azure RBAC, and hydrates applications with necessary connection information.
+You can configure passwordless connections in two ways: set up the managed identity and its access explicitly, or let Service Connector do it for you. Both approaches result in a managed identity with Azure RBAC access to the target service.
+
+### Configure managed identity explicitly
+
+Explicit setup works with every Azure hosting service that supports managed identities, and gives you full visibility into, and control over, each step:
+
+1. Enable a system-assigned or user-assigned managed identity on your app hosting service, such as Azure App Service, Azure Container Apps, Azure Functions, or Azure Kubernetes Service (AKS).
+1. Grant that identity only the access it needs on the target service. For most services, assign an Azure RBAC role, such as **Storage Blob Data Contributor**. For databases like Azure Database for PostgreSQL, configure a Microsoft Entra administrator and create a database role for the managed identity.
+1. Provide the app with the non-secret connection information it needs, such as the service endpoint, database name, and identity name, typically through app settings or environment variables.
+
+You can script these steps with the Azure CLI or define them in infrastructure as code by using Bicep or Terraform, so that they're repeatable across environments. For an end-to-end example, see [Tutorial: Access data with managed identity in Java on Azure Container Apps](/azure/container-apps/tutorial-java-quarkus-connect-managed-identity-postgresql-database).
+
+Use explicit configuration when:
+
+- Your app runs on a hosting service that Service Connector doesn't support, such as Azure Container Apps.
+- You define your infrastructure in Bicep, Terraform, or another infrastructure as code tool and want every identity and role assignment in source control.
+- You need to review, audit, or customize each role assignment or database permission.
+
+### Use Service Connector
+
+[Service Connector](/azure/service-connector/overview) automates the same steps with a single Azure CLI command or a guided Azure portal experience. It enables the managed identity on the compute service, configures access on the target service, sets the connection information as app settings or environment variables, and lets you validate the connection's health.
+
+Service Connector supports the following compute services:
+
+- Azure App Service
+- Azure Functions
+- Azure Kubernetes Service (AKS)
+- Azure Spring Apps, which is [scheduled for retirement](/azure/spring-apps/basic-standard/retirement-announcement)
+
+For supported target services, such as Azure Database for PostgreSQL, Azure Storage, and Azure Service Bus, see [What services are supported by Service Connector?](/azure/service-connector/overview#what-services-are-supported-by-service-connector).
+
+Use Service Connector when:
+
+- Your app runs on one of the supported compute services, and the target service is also supported.
+- You want to set up a connection quickly, for example during development or prototyping, without writing role assignments or database permission scripts.
+- You want built-in connection validation and suggested fixes for broken connections.
+
+### Connection information at runtime
 
 If you inspect the running environment of an application configured for passwordless connections, you can see the full connection string. The connection string carries, for example, a database server address, a database name, and an instruction to delegate authentication to an Azure authentication plugin, but it doesn't contain any passwords or secrets.
 
-The following video illustrates passwordless connections from apps to Azure services, using Java applications as an example. Similar coverage for other languages is forthcoming.
+The following video illustrates passwordless connections from apps to Azure services, using Java applications as an example. The concepts apply to every language that the Azure SDK supports.
 
 <br>
 
@@ -68,6 +103,9 @@ The order and locations in which `DefaultAzureCredential` searches for credentia
 - [Python](/python/api/overview/azure/identity-readme?view=azure-python&preserve-view=true#defaultazurecredential)
 
 For example, when you work locally with .NET, `DefaultAzureCredential` generally authenticates by using the account you used to sign in to Visual Studio, Azure CLI, or Azure PowerShell. When you deploy the app to Azure, `DefaultAzureCredential` automatically discovers and uses the [managed identity](/entra/identity/managed-identities-azure-resources/overview) of the associated hosting service, such as Azure App Service. You don't need to make any code changes for this transition.
+
+> [!TIP]
+> `DefaultAzureCredential` is convenient for local development. In production, consider using a specific credential, such as `ManagedIdentityCredential`, to avoid unexpected credential selection, reduce startup latency, and make authentication behavior predictable. For more information, see [Authentication best practices with the Azure Identity library for .NET](/dotnet/azure/sdk/authentication/best-practices).
 
 > [!NOTE]
 > A managed identity provides a security identity to represent an app or service. The Azure platform manages the identity and you don't need to provision or rotate secrets. To learn more, see the [overview](/entra/identity/managed-identities-azure-resources/overview) documentation.
